@@ -11,6 +11,7 @@
 
 ## Insights (articles written and clinically reviewed by Vericeus)
 
+- [Beyond Diagnosis: Why Administrative AI Could Be a Practical Starting Point for Philippine Healthcare](https://vericeus.com/insights/administrative-ai-philippine-healthcare/): Where administrative AI could help Filipino patients with admissions, HMO approvals and PhilHealth YAKAP benefits, its economics, and the safety, language and privacy limits it needs.
 - [Will Healthcare AI Work for Filipino Patients? Why Local Validation Matters](https://vericeus.com/insights/healthcare-ai-filipino-patients/): Why AI trained overseas needs local validation in the Philippines, with Philippine evidence on diabetic eye disease and TB screening, data control, and what hospitals should check.
 - [What China's AI Cooperation Initiative Could Mean for Healthcare in the Philippines](https://vericeus.com/insights/china-ai-cooperation-healthcare-philippines/): Where AI could help Philippine healthcare most and the safeguards needed.
 - [Can Extreme Heat Damage Your Kidneys? Causes, Warning Signs, and Prevention](https://vericeus.com/insights/extreme-heat-kidney-health/): How heat and dehydration can cause acute kidney injury, warning signs, and prevention.

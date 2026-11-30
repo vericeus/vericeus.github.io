@@ -6,7 +6,15 @@
   <atom:link href="https://vericeus.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Insights on healthcare and AI in the Philippines, by Vericeus.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 18 Nov 2026 06:10:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Beyond Diagnosis: Why Administrative AI Could Be a Practical Starting Point for Philippine Healthcare</title>
+    <link>https://vericeus.com/insights/administrative-ai-philippine-healthcare/</link>
+    <guid>https://vericeus.com/insights/administrative-ai-philippine-healthcare/</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <author>cbernardo@vericeus.com (Vericeus)</author>
+    <description>Administrative AI could help Filipino patients navigate admissions, HMO approvals and PhilHealth YAKAP benefits. Here is where it helps, what it costs and the safety limits it needs.</description>
+  </item>
   <item>
     <title>Will Healthcare AI Work for Filipino Patients? Why Local Validation Matters</title>
     <link>https://vericeus.com/insights/healthcare-ai-filipino-patients/</link>
