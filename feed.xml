@@ -6,7 +6,15 @@
   <atom:link href="https://vericeus.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Insights on healthcare and AI in the Philippines, by Vericeus.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Before Philippine Hospitals Buy AI, Ask the Nurses</title>
+    <link>https://vericeus.com/insights/before-philippine-hospitals-buy-ai-ask-nurses/</link>
+    <guid>https://vericeus.com/insights/before-philippine-hospitals-buy-ai-ask-nurses/</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <author>cbernardo@vericeus.com (Vericeus)</author>
+    <description>What the Kaiser nurses' strike teaches Philippine hospitals about buying AI: staffing, nurse authority, liability, and pilots that prove patients benefit.</description>
+  </item>
   <item>
     <title>Beyond Diagnosis: Why Administrative AI Could Be a Practical Starting Point for Philippine Healthcare</title>
     <link>https://vericeus.com/insights/administrative-ai-philippine-healthcare/</link>

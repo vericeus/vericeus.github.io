@@ -287,3 +287,6 @@ a { color: inherit; }
 .prose blockquote.patient-msg { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 3px solid var(--red); background: var(--sheet); border-radius: 0 6px 6px 0; }
 .prose blockquote.patient-msg p { font-size: clamp(18px, 2vw, 20px); font-style: italic; color: var(--ink); margin: 0; }
 .prose blockquote.patient-msg footer { font-family: var(--sans); font-size: 14px; color: var(--muted); margin-top: .5rem; }
+
+/* Article standfirst */
+.art-top .art-dek { margin: -0.75rem 0 2rem; }
