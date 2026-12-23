@@ -81,7 +81,8 @@
 .hero-photo .btn-line { color: #fff; border-color: rgba(255,255,255,.7); }
 .hero-photo .btn-line:hover { background: rgba(255,255,255,.12); }
 @media (max-width: 900px) { .hero-photo::before { background: rgba(21,35,45,.82); } }
-.hero-solo { grid-template-columns: 1.15fr 1fr; align-items: start; }
+.hero-solo { grid-template-columns: 1fr; gap: 2.5rem; }
+.hero-solo .h1 { max-width: 13em; }
 .hero-copy { padding-top: .6rem; }
 .hero-solo .h1 { margin: 0; }
 .hero-copy .lede, .hero-copy .detail { max-width: none; }
@@ -90,7 +91,6 @@
 .criteria b { font-size: clamp(1.5rem, 2.6vw, 2rem); margin-bottom: .4rem; }
 .about-head { align-items: start; }
 .about-head .lede { max-width: none; }
-.founder { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
 .founder-name { font-family: var(--serif); font-size: 1.5rem; color: var(--ink); }
 .founder-role { font-size: 14px; font-weight: 600; color: var(--teal); margin: .2rem 0 .8rem; }
 .founder-bio { color: var(--ink-2); line-height: 1.7; }
@@ -123,8 +123,6 @@
       <h1 class="h1">Health data and AI, built for Filipino patients.</h1>
     </div>
     <div class="hero-copy">
-      <p class="lede">Vericeus is a clinically grounded healthcare consultancy in the Philippines. We help hospitals, health-tech and AI teams, and researchers test whether their AI fits Filipino patients and plan how to use local health data responsibly.</p>
-      <p class="detail">Clinical judgment from a physician with 25 years of practice. One point of contact. Fewer handoffs.</p>
       <div class="actions">
         <a class="btn btn-ink" href="mailto:cbernardo@vericeus.com?subject=Project%20inquiry">Email us your project</a>
         <a class="btn btn-line" href="#insights">Read our insights</a>
@@ -235,7 +233,6 @@
     <div class="block-head about-head">
       <h2 class="h2">About Vericeus</h2>
       <div class="about-copy">
-        <p class="lede">Vericeus is a physician-led healthcare consultancy. Our clinical perspective comes from years of practice, utilization management, and healthcare operations, so our advice reflects how care and coverage decisions work in the real world.</p>
         <div class="founder" id="christian-bernardo">
           <p class="founder-name">Christian Bernardo, MD</p>
           <p class="founder-role">Founder and Clinical AI Strategist</p>
