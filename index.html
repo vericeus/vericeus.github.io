@@ -14,11 +14,12 @@
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="alternate" type="application/rss+xml" title="Vericeus Insights" href="/feed.xml"/>
 <link rel="preload" as="image" href="/assets/img/manifesto-1680.webp"/>
-<link rel="icon" href="/logo.png" type="image/png"/>
+<link rel="icon" href="/assets/img/vericeus-icon.png" type="image/png" sizes="192x192"/>
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="/assets/site.css"/>
+<link rel="stylesheet" href="/assets/site.css?v=20261223"/>
 <style>
 /* Homepage sections: Insights, mission, proof */
 .menu a.insights-link { color: var(--teal); font-weight: 600; }
@@ -92,7 +93,8 @@
 .founder { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
 .founder-name { font-family: var(--serif); font-size: 1.5rem; color: var(--ink); }
 .founder-role { font-size: 14px; font-weight: 600; color: var(--teal); margin: .2rem 0 .8rem; }
-.founder p:last-child { color: var(--ink-2); line-height: 1.7; }
+.founder-bio { color: var(--ink-2); line-height: 1.7; }
+.founder-bio + .founder-bio { margin-top: 1rem; }
 @media (max-width: 900px) { .hero-solo { grid-template-columns: 1fr; } .insights .block-head { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -101,7 +103,7 @@
 
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Vericeus home"><img src="/logo.png" alt="" width="34" height="34"/><b>Vericeus</b></a>
+    <a class="brand" href="/" aria-label="Vericeus home"><img src="/assets/img/vericeus-logo.webp" alt="Vericeus" width="720" height="219"/></a>
     <nav class="menu" aria-label="Main">
       <a class="insights-link" href="#insights">Insights</a>
       <a class="opt" href="#services">Services</a>
@@ -236,8 +238,10 @@
         <p class="lede">Vericeus is a physician-led healthcare consultancy. Our clinical perspective comes from years of practice, utilization management, and healthcare operations, so our advice reflects how care and coverage decisions work in the real world.</p>
         <div class="founder" id="christian-bernardo">
           <p class="founder-name">Christian Bernardo, MD</p>
-          <p class="founder-role">Founder and proprietor</p>
-          <p>Christian brings 25 years of clinical practice to Vericeus. His experience spans clinical practice, emergency and industrial care, associate medical directorship, and U.S. healthcare utilization management. He is a regular physician evaluator of AI-generated health answers for a medical AI foundation, and personally leads every Vericeus engagement, from clinical review and AI evaluation to health data advisory.</p>
+          <p class="founder-role">Founder and Clinical AI Strategist</p>
+          <p class="founder-bio">Dr. Christian Bernardo founded Vericeus on the belief that physicians should play a central role in shaping the future of artificial intelligence in healthcare. He envisions a future where medical AI reflects the diversity of the populations it serves, the realities of clinical practice, and the needs of healthcare systems beyond the markets where these technologies are developed.</p>
+          <p class="founder-bio">Drawing on 25 years of experience across emergency medicine, industrial healthcare, medical leadership, and U.S. healthcare utilization management, Christian brings a perspective that spans both patient care and the systems that govern it.</p>
+          <p class="founder-bio">His work evaluating AI-generated health information gives him firsthand insight into the capabilities and limitations of medical AI. Through Vericeus, he advocates for greater clinical accountability, locally representative health data, and independent evaluation of AI systems before they enter clinical practice.</p>
         </div>
       </div>
     </div>
@@ -273,7 +277,7 @@
       <p>Send your AI outputs, data questions, or project idea. We'll reply with next steps, pricing, and a timeline.</p>
       <a class="btn" href="mailto:cbernardo@vericeus.com?subject=Project%20inquiry">Email cbernardo@vericeus.com</a>
     </div>
-    <div class="mark"><img src="/logo.png" alt="Vericeus caduceus logo" width="120" height="120"/><p class="motto">Truth in Filipino health data.</p></div>
+    <div class="mark"><img src="/assets/img/vericeus-logo-light.webp" alt="Vericeus logo" width="720" height="219"/><p class="motto">Truth in Filipino health data.</p></div>
   </div>
 </section>
 <footer class="site-foot">
@@ -291,7 +295,7 @@
       "@id": "https://vericeus.com/#org",
       "name": "Vericeus",
       "url": "https://vericeus.com/",
-      "logo": "https://vericeus.com/logo.png",
+      "logo": "https://vericeus.com/assets/img/vericeus-logo.png",
       "slogan": "Truth in Filipino health data.",
       "description": "Physician-led healthcare consultancy in the Philippines advising on medical AI evaluation and Filipino health data strategy.",
       "areaServed": {
@@ -417,8 +421,8 @@
       "@type": "Person",
       "@id": "https://vericeus.com/#christian-bernardo",
       "name": "Christian Bernardo, MD",
-      "jobTitle": "Founder and Proprietor",
-      "description": "Physician with 25 years of clinical practice, physician evaluator of AI-generated health answers, and experience in U.S. healthcare utilization management.",
+      "jobTitle": "Founder and Clinical AI Strategist",
+      "description": "Physician with 25 years of experience across emergency medicine, industrial healthcare, medical leadership, and U.S. healthcare utilization management. Evaluates AI-generated health information.",
       "url": "https://vericeus.com/#christian-bernardo",
       "worksFor": {
         "@id": "https://vericeus.com/#org"
