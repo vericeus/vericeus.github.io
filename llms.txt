@@ -1,6 +1,6 @@
 # Vericeus
 
-> Vericeus is a physician-led healthcare company in the Philippines. Its work spans medical AI, Filipino health data, and health insights, with the mission of consolidated, consented local health data for Filipino patients. Founded and run by Christian Bernardo, MD, a physician with 25 years of clinical practice who evaluates AI-generated health answers. Tagline: "Truth in Filipino health data." Contact by email only: cbernardo@vericeus.com
+> Vericeus is a physician-led healthcare company in the Philippines. Its work spans medical AI, Filipino health data, and health insights, with the mission of consolidated, consented local health data for Filipino patients. Founded and run by Christian Bernardo, MD, a physician with 25 years of clinical practice who evaluates AI-generated health answers. Contact by email only: cbernardo@vericeus.com
 
 ## Services
 

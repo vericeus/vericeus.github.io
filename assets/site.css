@@ -169,8 +169,7 @@ a { color: inherit; }
 .closing .btn { background: #fff; color: var(--ink); border-color: #fff; }
 .closing .btn:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); }
 .closing .mark { justify-self: end; text-align: right; }
-.closing .mark img { width: 260px; height: auto; margin-left: auto; margin-bottom: 1rem; }
-.closing .motto { font-family: var(--serif); font-style: italic; font-size: 1.5rem; color: #D9C38F; }
+.closing .mark img { width: 260px; height: auto; margin-left: auto; }
 @media (max-width: 760px) { .closing .wrap { grid-template-columns: 1fr; } .closing .mark { justify-self: start; text-align: left; } .closing .mark img { margin-left: 0; } }
 
 .site-foot { background: var(--ink); color: rgba(233,238,240,.6); border-top: 1px solid rgba(255,255,255,.12); }
